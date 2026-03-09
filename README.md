@@ -8,7 +8,12 @@ A simple, personal task management web application built for my own day-to-day u
 
 **Task Manager** is a lightweight, browser-based to-do and task tracking website designed to help me stay organised. It allows me to quickly add, manage, and track tasks without any sign-up or backend required — everything runs directly in the browser.
 
----
+---<img width="1906" height="921" alt="4" src="https://github.com/user-attachments/assets/544af338-9173-4ce0-843a-bac79a30130e" />
+<img width="1896" height="928" alt="1" src="https://github.com/user-attachments/assets/852e89dc-1c1f-426a-8bfb-e12e8abfea69" />
+<img width="1905" height="911" alt="2" src="https://github.com/user-attachments/assets/bd723d2f-0c74-42d2-b8e9-77a4e5e60209" />
+<img width="1919" height="921" alt="3" src="https://github.com/user-attachments/assets/4a92a719-e059-4b44-b8e7-7ce7b384544f" />
+
+
 
 ## ✨ Features
 
